@@ -6198,6 +6198,19 @@
         "surveillance:type": "ALPR",
         "surveillance:zone": "traffic"
       }
+    },
+    {
+      "type": "node",
+      "id": 14486558275,
+      "lat": 57.0557648,
+      "lon": 9.9382765,
+      "tags": {
+        "camera:mount": "pole",
+        "camera:type": "fixed",
+        "man_made": "surveillance",
+        "note": "Nord og syd",
+        "surveillance:type": "ALPR"
+      }
     }
   ],
   "osm3s": {

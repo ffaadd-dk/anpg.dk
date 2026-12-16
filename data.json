@@ -6211,6 +6211,20 @@
         "note": "Nord og syd",
         "surveillance:type": "ALPR"
       }
+    },
+    {
+      "type": "node",
+      "id": 14489313401,
+      "lat": 57.0550753,
+      "lon": 9.9381690,
+      "tags": {
+        "direction": "25;160",
+        "man_made": "surveillance",
+        "support": "pole",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "parking"
+      }
     }
   ],
   "osm3s": {
